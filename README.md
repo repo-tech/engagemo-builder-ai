@@ -38,7 +38,7 @@ The system streamlines school operations by allowing active management of timeta
 - **Tools**: Used SonarQube for checking code smell, duplicasy, reducing code cogncognitive complexity, code refactoring
 - **Other**: Real-time features (Socket.io / WebRTC for meetings?), Authentication (JWT / Session), etc.
 
-## 📸 Screenshots
+<!-- ## 📸 Screenshots
 
 (Add 4–6 screenshots here to make it visually appealing)
 
@@ -54,7 +54,7 @@ The system streamlines school operations by allowing active management of timeta
 4. Student Timetable & Marks View  
    ![Student View](screenshots/student-view.png)
 
-(Add actual image files to a `screenshots/` folder in your repo and update the paths)
+(Add actual image files to a `screenshots/` folder in your repo and update the paths) -->
 
 ## 🚀 Installation & Setup
 
