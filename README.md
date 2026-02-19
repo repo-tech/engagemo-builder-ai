@@ -1,102 +1,63 @@
-# Application template
+# Engagemo.ai
 
-[About](#about)  
-[Deployment](#deployment)  
-[Secret management](docs/secrets.md)  
-[Setup](#setup)  
-[Environment variables](#environment-variables)  
-[Custom DNS names](https://gitlab.builder.ai/devops/template-app/blob/master/docs/cnames.md)  
-[Configure backend URL](/docs/backend_url.md)  
-[Configure mobile app metadata](/docs/metadata.md) 
+A comprehensive **web-based School Management System** developed for **Deeporion Technology Pvt Ltd**.  
+It enables real-time scheduling of meetings, class management, student/teacher/admin interactions, assessments, subject handling, new student onboarding, and full administrative control (especially for Principals/Admins).
 
-## About  
+The system streamlines school operations by allowing active management of timetables, meetings, classes, assessments, and student records through role-based access.
 
-Provide a template for an application.  
-The template included a bare bones rails application that can be contanarised and deployed to kubernetes.
+## ✨ Key Features
 
-The repository is setup with a Dockerfile and will build and image and push it to the internal repository.
+- **Role-based Access Control**
+  - **Admin / Principal**: Full control — manage schedules, meetings, users (add/remove students/teachers), subjects, classes, assessments, notices, and system settings.
+  - **Teachers**: Schedule and manage classes, take attendance, conduct assessments, upload marks/results, schedule meetings with students/parents.
+  - **Students**: View timetable, join scheduled meetings/classes, check assessments/marks, attendance records, and important notices.
 
-A helm chart in the `app-deploy-fe` folder will also deploy the application to your kubernetes cluster.
+- **Live Meeting & Scheduling**
+  - Real-time meeting creation and scheduling for teachers, students, and admins.
+  - Calendar integration for classes, parent-teacher meetings, and events.
 
-## Deployment
+- **Core School Management Modules**
+  - Student management (admission, profiles, records)
+  - Teacher & staff management
+  - Subject & class assignment
+  - Timetable generation and management
+  - Assessment / Exam management (tests, marks entry, report cards)
+  - Attendance tracking
+  - Adding new students and bulk operations
 
-The repository contains all the components for a fully automated build and deploy system.  
-Once the kubernetes cluster is created, merges to master will be automatically tagged with a version and deployed.
+- **Additional Modules** (depending on your implementation)
+  - Notice / Announcement board
+  - Fee tracking (if included)
+  - Reports & analytics for admins
 
-[Deployment workflow](docs/deployment.md)  
+## 🛠️ Tech Stack
 
-### Secret management
+(Replace/update this section with your actual technologies)
 
-[Secrets](docs/secrets.md)  
+- **Frontend**: React.js (Class/Functional components, Block level architecture) / Next.js / HTML, CSS, JavaScript, MUI 4,5/Tailwind, Jest, RTL, Enzyme.
+- **Tools**: Used SonarQube for checking code smell, duplicasy, reducing code cogncognitive complexity, code refactoring
+- **Other**: Real-time features (Socket.io / WebRTC for meetings?), Authentication (JWT / Session), etc.
 
+## 📸 Screenshots
 
-## Setup
+(Add 4–6 screenshots here to make it visually appealing)
 
-Clone (make a copy) of this repository.
+1. Admin Dashboard  
+   ![Admin Dashboard](screenshots/admin-dashboard.png)
 
-Choose a name specific to your project, it must start with a letter and only contain letters, numbers or hyphens ( - ) and underscores ( _ )
+2. Meeting Scheduling Interface  
+   ![Meeting Scheduler](screenshots/meeting-scheduler.png)
 
-In your project under settings, set the following variables
+3. Teacher Class Management  
+   ![Teacher Panel](screenshots/teacher-panel.png)
 
-## Environment Variables
+4. Student Timetable & Marks View  
+   ![Student View](screenshots/student-view.png)
 
-The following are made available to your pod as environment variables:  
+(Add actual image files to a `screenshots/` folder in your repo and update the paths)
 
-TEMPLATEAPP_DATABASE  
-The name of the database created.  
+## 🚀 Installation & Setup
 
-TEMPLATEAPP_DATABASE_USER  
-User to authenticate with database.  
-
-TEMPLATEAPP_DATABASE_PASSWORD  
-Password for database authentication.  
-
-TEMPLATE_DATABASE_HOSTNAME  
-Database hostname to connect to.  
-
-### User defined variables
-
-You can define vaules to pass to your applicaiton in the app-deploy-fe/vaules.yml file, with "appExtConfig".  
-For example:  
-```yaml
-appExtConfig:
-  extval1: "example1"
-  EXTVAL2: "example2"
-```
-
-This will expose environment variables in your pod such as :
-```bash
-# echo $EXTVAL2
-example2
-```
-You may add any many variables as you need, using names of your choosing.  
-
-
-## DEPLOY_TOKEN AND USER
-You must generate the value here from within the Gitlab web interface. Go to:  
-Under Settings -> Repository, select all scopes. Click "Create deploy token"
-
-**IMPORTANT**: set the name of the token to `gitlab-deploy-token` as this will ensure it gets injected to the pipeline automatically.
-
-## Deployment only
-
-To use this repo to function as just a deployment :  
-* Make a copy of your application repo into a new repository.
-* Add the existing gitab-ci variables to the new repo
-  * If deploying to a new cluser, ensure you replace the KUBECONFIG variable to point to the new cluster
-* Remove the application code and Dockerfile
-* Remove the build stage in the .gitlab-ci.yml file
-* Set the gitlab-ci variable `CONTAINER_IMAGE` to your image name, e.g.
-  * `CONTAINER_IMAGE=gitlab.builder.ai:5000/ruby-app`
-* Set the gitlab-ci variable `APP_VERSION` to the version you wish to deploy e.g.
-  * `APP_VERSION=0.0.12`
-
-## Customisation
-
-All of the component relating to build the container and deploying it are included in this repository.  
-
-Make only the changes that you need and remember, "with great power comes great responsibility"
-
-
-
-
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/repo-tech/engagemo-builder-ai.git
