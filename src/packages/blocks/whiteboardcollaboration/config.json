@@ -1,0 +1,73 @@
+{
+  "id": "WhiteboardCollaboration",
+  "version": "0.0.2",
+  "status": "preAlpha",
+  "path": "./packages/blocks/WhiteboardCollaboration",
+  "assembler-adapters": [],
+  "mobile": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "WhiteboardCollaboration"
+    ],
+    "assembler-dependencies": [
+      "\"socket.io-client\": \"4.5.2\""
+    ],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [
+      "\"jest-canvas-mock\": \"^2.4.0\""
+    ],
+    "merge-engine-screens": {
+      "WhiteboardCollaboration": {
+        "file": "WhiteboardCollaboration.tsx",
+        "extends": "WhiteboardCollaborationController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "WhiteboardCollaborationController",
+            "path": "./WhiteboardCollaborationController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./WhiteboardCollaborationController"
+          }
+        ]
+      }
+    }
+  },
+  "web": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "WhiteboardCollaboration"
+    ],
+    "assembler-dependencies": [
+      "\"socket.io-client\": \"4.5.2\""
+    ],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [
+      "\"jest-canvas-mock\": \"^2.4.0\""
+    ],
+    "merge-engine-screens": {
+      "WhiteboardCollaboration": {
+        "file": "WhiteboardCollaboration.web.tsx",
+        "extends": "WhiteboardCollaborationController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "WhiteboardCollaborationController",
+            "path": "./WhiteboardCollaborationController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./WhiteboardCollaborationController"
+          }
+        ]
+      }
+    }
+  }
+}

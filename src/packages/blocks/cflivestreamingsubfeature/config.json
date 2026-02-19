@@ -1,0 +1,69 @@
+{
+  "id": "cflivestreamingsubfeature",
+  "version": "1.1.0",
+  "status": "preAlpha",
+  "path": "./packages/blocks/cflivestreamingsubfeature",
+  "assembler-adapters": [],
+  "mobile": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "Cflivestreamingsubfeature"
+    ],
+    "assembler-dependencies": [
+      "\"@react-native-picker/picker\": \"^2.5.0\""
+    ],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "Cflivestreamingsubfeature": {
+        "file": "Cflivestreamingsubfeature.tsx",
+        "extends": "CflivestreamingsubfeatureController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "CflivestreamingsubfeatureController",
+            "path": "./CflivestreamingsubfeatureController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./CflivestreamingsubfeatureController"
+          }
+        ]
+      }
+    }
+  },
+  "web": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "Cflivestreamingsubfeature"
+    ],
+    "assembler-dependencies": [
+      "\"@react-native-picker/picker\": \"^2.5.0\""
+    ],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "Cflivestreamingsubfeature": {
+        "file": "Cflivestreamingsubfeature.web.tsx",
+        "extends": "CflivestreamingsubfeatureController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "CflivestreamingsubfeatureController",
+            "path": "./CflivestreamingsubfeatureController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./CflivestreamingsubfeatureController"
+          }
+        ]
+      }
+    }
+  }
+}

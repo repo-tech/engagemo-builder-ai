@@ -1,0 +1,17 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="28px" height="28px" viewBox="0 0 28 28" version="1.1">
+  <defs>
+    <path d="M14 28C21.732 28 28 21.732 28 14C28 6.26801 21.732 0 14 0C6.26801 0 0 6.26801 0 14C0 21.732 6.26801 28 14 28Z" id="path_1"/>
+    <clipPath id="clip_1">
+      <use xlink:href="#path_1"/>
+    </clipPath>
+  </defs>
+  <g id="group_arrow">
+    <g id="view_Path">
+      <use stroke="none" fill="#F1F5F8" xlink:href="#path_1" fill-rule="evenodd"/>
+      <g clip-path="url(#clip_1)">
+        <use xlink:href="#path_1" fill="none" stroke="#D4DCE5" stroke-width="1"/>
+      </g>
+    </g>
+    <path d="M11.5 9L16.5 14L11.5 19" id="view_arrow" fill="none" fill-rule="evenodd" stroke="#3F526D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

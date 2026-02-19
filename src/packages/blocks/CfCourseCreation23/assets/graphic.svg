@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Add Graphic Org</title>
+    <g id="Create-Lesson" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Medium-Copy-228" transform="translate(-1229.000000, -651.000000)">
+            <g id="Group-13" transform="translate(1229.000000, 647.000000)">
+                <g id="status-up" transform="translate(0.000000, 4.000000)">
+                    <line x1="5.73323568" y1="15.1250648" x2="5.73323568" y2="13.4000651" id="Vector" stroke="#2B3D7D" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="0,0"></line>
+                    <line x1="10" y1="15.1250076" x2="10" y2="11.6750081" id="Vector" stroke="#2B3D7D" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="0,0"></line>
+                    <line x1="14.2667643" y1="15.1249425" x2="14.2667643" y2="9.9416097" id="Vector" stroke="#2B3D7D" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="0,0"></line>
+                    <path d="M14.2665696,4.87508138 L13.8832355,5.32508135 C11.7582355,7.8084147 8.90823563,9.56674839 5.73323568,10.358415" id="Vector" stroke="#2B3D7D" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+                    <path d="M11.8249512,4.87508138 L14.2666189,4.87508138 L14.2666189,7.30841517" id="Vector" stroke="#2B3D7D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+                    <path d="M12.5,18.3333333 C16.6666667,18.3333333 18.3333333,16.6666667 18.3333333,12.5 L18.3333333,7.5 C18.3333333,3.33333333 16.6666667,1.66666667 12.5,1.66666667 L7.5,1.66666667 C3.33333333,1.66666667 1.66666667,3.33333333 1.66666667,7.5 L1.66666667,12.5 C1.66666667,16.6666667 3.33333333,18.3333333 7.5,18.3333333 L12.5,18.3333333 Z" id="Vector" stroke="#2B3D7D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+                    <path d="M20,0 L20,20 L0,20 L0,0 L20,0 Z" id="Vector" opacity="0"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

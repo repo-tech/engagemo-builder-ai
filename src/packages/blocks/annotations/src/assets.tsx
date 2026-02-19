@@ -1,0 +1,10 @@
+export const commentIcon = require("../assets/view_comment.svg");
+export const highlighterIcon = require("../assets/view_highlight.svg");
+export const moreIcon = require("../assets/view_more.svg");
+export const blueIcon = require("../assets/view_blue.svg");
+export const orangeIcon = require("../assets/view_orange.svg");
+export const redIcon = require("../assets/view_red.svg");
+export const violetIcon = require("../assets/view_violet.svg");
+export const yellowIcon = require("../assets/view_yellow.svg");
+export const greenIcon = require("../assets/view_green.svg");
+export const indigoIcon = require("../assets/view_indigo.svg");

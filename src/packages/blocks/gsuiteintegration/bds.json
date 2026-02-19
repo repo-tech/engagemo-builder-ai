@@ -1,0 +1,14 @@
+{
+  "id": "gsuiteintegration",
+  "label": "gsuiteintegration",
+  "author": "CMT",
+  "license": "BSD",
+  "summary": "",
+  "version": "1.0.0",
+  "platform": [
+    "desktop",
+    "mobile"
+  ],
+  "mobile": [],
+  "web": []
+}

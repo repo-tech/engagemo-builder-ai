@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="18px" viewBox="0 0 16 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>edit</title>
+    <g id="My-Class" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="edit-2" transform="translate(-1.000000, 0.000000)">
+            <path d="M3.78748021,9.21747923 C3.5549802,9.46497924 3.3299801,9.95247947 3.2849801,10.2899795 L3.0074802,12.7199786 C2.9099802,13.5974785 3.53998017,14.1974796 4.40998015,14.0474796 L6.82498026,13.6349802 C7.16248025,13.5749802 7.6349798,13.3274795 7.8674798,13.0724795 L14.0249805,6.55497909 C15.0899805,5.42997909 15.5699794,4.14747941 13.9124794,2.57997948 C12.2624794,1.02747953 11.0099801,1.57497936 9.94498014,2.69997936 L3.78748021,9.21747923 Z" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+            <path d="M8.91751099,3.78753662 C9.24001099,5.85753661 10.9200109,7.44003633 13.0050108,7.65003633" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+            <line x1="2.25" y1="16.5" x2="15.75" y2="16.5" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0"></line>
+            <path d="M18,0 L18,18 L0,18 L0,0 L18,0 Z" id="Vector" opacity="0"></path>
+        </g>
+    </g>
+</svg>

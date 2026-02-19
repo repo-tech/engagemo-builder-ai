@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testExecutions version="1">
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/forgot-password/__tests__/step-definitions/forgot-password.web.steps.tsx">
+        <testCase name="Forgot Password User navigates to Email Log In" duration="172"/>
+    </file>
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/forgot-password/__tests__/step-definitions/new-password.web.steps.tsx">
+        <testCase name="New Password User navigates to Email Log In" duration="155"/>
+    </file>
+</testExecutions>

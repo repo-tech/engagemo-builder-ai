@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="14px" viewBox="0 0 18 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>show_password</title>
+    <g id="My-Class" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="eye" transform="translate(0.000000, -2.000000)">
+            <path d="M9.0000329,11.6850328 C7.51503289,11.6850328 6.31503296,10.4850329 6.31503296,9.0000329 C6.31503296,7.51503289 7.51503289,6.31503296 9.0000329,6.31503296 C10.4850329,6.31503296 11.6850328,7.51503289 11.6850328,9.0000329 C11.6850328,10.4850329 10.4850329,11.6850328 9.0000329,11.6850328 Z" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+            <path d="M15.8324747,10.9424779 C16.5074747,9.88497797 16.5074747,8.10747752 15.8324747,7.04997754 C14.1149747,4.34997761 11.6474742,2.78997803 8.99997425,2.78997803 C6.35247427,2.78997803 3.8849743,4.34997761 2.16747433,7.04997754 C1.49247435,8.10747752 1.49247435,9.88497797 2.16747433,10.9424779 C3.8849743,13.6424779 6.35247427,15.2024789 8.99997425,15.2024789 C11.6474742,15.2024789 14.1149747,13.6424779 15.8324747,10.9424779 Z" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+            <path d="M18,0 L18,18 L0,18 L0,0 L18,0 Z" id="Vector" opacity="0" transform="translate(9.000000, 9.000000) rotate(-180.000000) translate(-9.000000, -9.000000) "></path>
+        </g>
+    </g>
+</svg>

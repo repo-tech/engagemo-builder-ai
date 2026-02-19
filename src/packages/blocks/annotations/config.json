@@ -1,0 +1,50 @@
+{
+  "id": "Annotations",
+  "version": "1.0.0",
+  "status": "",
+  "path": "./packages/blocks/annotations",
+  "assembler-adapters": [],
+  "mobile": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+    ],
+    "assembler-dependencies": [],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {}
+  },
+  "web": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "Annotations"
+    ],
+    "assembler-dependencies": [
+      "\"react-pdf-highlighter\": \"^5.4.0\""
+    ],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "Annotations": {
+        "file": "Annotations.web.tsx",
+        "extends": "AnnotationsController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "AnnotationsController",
+            "path": "./AnnotationsController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./AnnotationsController"
+          }
+        ]
+      }
+    }
+  }
+}

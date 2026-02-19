@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="18px" viewBox="0 0 16 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>send_reminder</title>
+    <g id="My-Class" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Medium-Copy-79" transform="translate(-1207.000000, -757.000000)">
+            <g id="group_GroupCopy-Copy-3" transform="translate(1182.000000, 548.000000)">
+                <g id="notification-bing" transform="translate(24.000000, 209.000000)">
+                    <line x1="9" y1="4.82995605" x2="9" y2="7.32745636" id="Vector" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="0,0"></line>
+                    <path d="M4.02001494,6.49499989 L4.02001494,8.07000017 C4.02001494,8.58000018 3.81001485,9.34499998 3.54751486,9.77999997 L2.59501487,11.3699999 C2.01001489,12.3524998 2.41501468,13.4474999 3.49501473,13.8074999 C7.08001488,15 10.9575137,15 14.5425138,13.8074999 C15.5550139,13.4699999 15.9900144,12.2849999 15.4425144,11.3699999 L14.4900141,9.77999997 C14.2275141,9.34499998 14.0175154,8.57250018 14.0175154,8.07000017 L14.0175154,6.49499989 C14.0100154,3.74999982 11.7600154,1.5 9.01501536,1.5 C6.25501531,1.5 4.02001494,3.73499984 4.02001494,6.49499989 Z" id="Vector" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+                    <path d="M11.4975328,14.1150513 C11.4975328,15.4875513 10.3725329,16.6125512 9.0000329,16.6125512 C8.31753288,16.6125512 7.68753263,16.3275516 7.23753262,15.8775516 C6.7875326,15.4275515 6.50253296,14.7975513 6.50253296,14.1150513" id="Vector" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+                    <path d="M18,0 L18,18 L0,18 L0,0 L18,0 Z" id="Vector" opacity="0"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

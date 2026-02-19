@@ -1,0 +1,17 @@
+#CDE Custom area
+variables:
+ PROJECT_TYPE: "studio_pro" 
+#End - CDE Custom area
+include:
+  - project: 'public-tools/deploy-templates'
+    ref: master
+    file: '/app-fe/.gitlab-ci-main.yml'
+
+generate_child_pipelines:
+  image: ${RO_REGISTRY}/devsecops/build-images/child-pipeline-generator:mr-fix-notify-job-pagination
+  script:
+   - export AWS_ACCESS_KEY_ID=$(builder_vault_secrets --path custom/devops/child-pipeline-generator --secret AWS_ACCESS_KEY_ID --read)
+   - export AWS_SECRET_ACCESS_KEY=$(builder_vault_secrets --path custom/devops/child-pipeline-generator --secret AWS_SECRET_ACCESS_KEY --read)
+   - echo "$GITLAB_TOKEN https://$CI_SERVER_HOST/api/v4/projects/$CI_PROJECT_ID/pipelines/$CI_PIPELINE_ID/jobs"
+   - child-pipeline-generator fe-unit-tests ${PIPELINE_GENERATOR_ARGS} -f ${PIPELINE_GENERATOR_INPUT} > block-unit-tests.yml
+  

@@ -1,0 +1,65 @@
+{
+  "id": "CfQuestionBank2",
+  "version": "0.0.2",
+  "status": "preAlpha",
+  "path": "./packages/blocks/CfQuestionBank2",
+  "assembler-adapters": [],
+  "mobile": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "CfQuestionBank2"
+    ],
+    "assembler-dependencies": [],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "CfQuestionBank2": {
+        "file": "CfQuestionBank2.tsx",
+        "extends": "CfQuestionBank2Controller",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "CfQuestionBank2Controller",
+            "path": "./CfQuestionBank2Controller"
+          },
+          {
+            "value": "{Props}",
+            "path": "./CfQuestionBank2Controller"
+          }
+        ]
+      }
+    }
+  },
+  "web": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "CfQuestionBank2"
+    ],
+    "assembler-dependencies": [],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "CfQuestionBank2": {
+        "file": "CfQuestionBank2.web.tsx",
+        "extends": "CfQuestionBank2Controller",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "CfQuestionBank2Controller",
+            "path": "./CfQuestionBank2Controller"
+          },
+          {
+            "value": "{Props}",
+            "path": "./CfQuestionBank2Controller"
+          }
+        ]
+      }
+    }
+  }
+}

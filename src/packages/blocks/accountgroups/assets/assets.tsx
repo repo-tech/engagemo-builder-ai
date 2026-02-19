@@ -1,0 +1,10 @@
+export const logoMini= require("../assets/logo-white.svg")
+export const notification= require("../assets/notification.svg")
+export const profile= require("../assets/userimg.svg")
+export const teacher= require("../assets/teacher.svg")
+export const student= require("../assets/student.svg")
+export const filterIcon= require("../assets/filterIcon.svg")
+export const searchIcon= require("../assets/searchIcon.svg")
+export const studentIcon= require("../assets/student_icon.svg")
+export const teacherIcon= require("../assets/teacher_icon.svg")
+

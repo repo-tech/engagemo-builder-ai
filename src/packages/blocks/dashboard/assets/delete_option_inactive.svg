@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="18px" viewBox="0 0 16 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>delete</title>
+    <g id="My-Class" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="trash" transform="translate(-1.000000, 0.000000)">
+            <path d="M15.75,4.48498535 C13.2525001,4.23748534 10.7399996,4.10998535 8.23499966,4.10998535 C6.75,4.10998535 5.26499999,4.18498549 3.77999997,4.33498549 L2.25,4.48498535" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+            <path d="M6.375,3.72749984 L6.5400002,2.74500006 C6.6600002,2.03250007 6.74999964,1.5 8.01749969,1.5 L9.98250031,1.5 C11.2500004,1.5 11.3474998,2.06250004 11.4599998,2.75250006 L11.625,3.72749984" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+            <path d="M14.1375189,6.85501099 L13.6500192,14.40751 C13.5675192,15.5850101 13.5000179,16.5000107 11.4075179,16.5000107 L6.59251821,16.5000107 C4.50001824,16.5000107 4.43251838,15.5850101 4.35001838,14.40751 L3.86251831,6.85501099" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></path>
+            <line x1="7.74751282" y1="12.375" x2="10.2450128" y2="12.375" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></line>
+            <line x1="7.125" y1="9.375" x2="10.875" y2="9.375" id="Vector" stroke="#292D32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,0" fill-rule="nonzero"></line>
+            <path d="M18,0 L18,18 L0,18 L0,0 L18,0 Z" id="Vector" opacity="0"></path>
+        </g>
+    </g>
+</svg>

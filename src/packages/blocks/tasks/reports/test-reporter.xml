@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testExecutions version="1">
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/tasks/__tests__/step-definitions/TaskList.steps.tsx">
+        <testCase name="Tasks User navigates to TaskList" duration="421"/>
+    </file>
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/tasks/__tests__/step-definitions/tasks.steps.tsx">
+        <testCase name="Tasks User navigates to Tasks" duration="480"/>
+    </file>
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/tasks/__tests__/step-definitions/Task.steps.tsx">
+        <testCase name="Tasks User navigates to Task" duration="1031"/>
+    </file>
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/tasks/__tests__/step-definitions/tasks.web.steps.tsx">
+        <testCase name="Tasks User navigates to Tasks" duration="66"/>
+    </file>
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/tasks/__tests__/step-definitions/TaskList.web.steps.tsx">
+        <testCase name="Tasks User navigates to TaskList" duration="61"/>
+        <testCase name="Tasks StudentTaskList component" duration="18"/>
+        <testCase name="Tasks AssignmentsList component" duration="7"/>
+        <testCase name="Tasks QuizzeList component" duration="6"/>
+        <testCase name="Tasks TaskListController component" duration="54"/>
+    </file>
+    <file path="/data/home/ubuntu/Desktop/iqlearnakifedublackhat22-296088-react/src/packages/blocks/tasks/__tests__/step-definitions/Task.web.steps.tsx">
+        <testCase name="Tasks User navigates to Task" duration="279"/>
+    </file>
+</testExecutions>

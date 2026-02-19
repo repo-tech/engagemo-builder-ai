@@ -1,0 +1,65 @@
+{
+  "id": "CfCourseCreation23",
+  "version": "0.0.2",
+  "status": "preAlpha",
+  "path": "./packages/blocks/CfCourseCreation23",
+  "assembler-adapters": [],
+  "mobile": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "CfCourseCreation23"
+    ],
+    "assembler-dependencies": [],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "CfCourseCreation23": {
+        "file": "CfCourseCreation23.tsx",
+        "extends": "CfCourseCreation23Controller",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "CfCourseCreation23Controller",
+            "path": "./CfCourseCreation23Controller"
+          },
+          {
+            "value": "{Props}",
+            "path": "./CfCourseCreation23Controller"
+          }
+        ]
+      }
+    }
+  },
+  "web": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "CfCourseCreation23"
+    ],
+    "assembler-dependencies": [],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "CfCourseCreation23": {
+        "file": "CfCourseCreation23.web.tsx",
+        "extends": "CfCourseCreation23Controller",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "CfCourseCreation23Controller",
+            "path": "./CfCourseCreation23Controller"
+          },
+          {
+            "value": "{Props}",
+            "path": "./CfCourseCreation23Controller"
+          }
+        ]
+      }
+    }
+  }
+}

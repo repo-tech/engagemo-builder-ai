@@ -1,0 +1,65 @@
+{
+  "id": "DownloadPermissions",
+  "version": "0.0.2",
+  "status": "preAlpha",
+  "path": "./packages/blocks/DownloadPermissions",
+  "assembler-adapters": [],
+  "mobile": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "DownloadPermissions"
+    ],
+    "assembler-dependencies": [],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "DownloadPermissions": {
+        "file": "DownloadPermissions.tsx",
+        "extends": "DownloadPermissionsController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "DownloadPermissionsController",
+            "path": "./DownloadPermissionsController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./DownloadPermissionsController"
+          }
+        ]
+      }
+    }
+  },
+  "web": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [
+      "DownloadPermissions"
+    ],
+    "assembler-dependencies": [],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "DownloadPermissions": {
+        "file": "DownloadPermissions.web.tsx",
+        "extends": "DownloadPermissionsController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "DownloadPermissionsController",
+            "path": "./DownloadPermissionsController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./DownloadPermissionsController"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "gsuiteintegration",
+  "version": "1.0.0",
+  "status": "preAlpha",
+  "path": "./packages/blocks/gsuiteintegration",
+  "assembler-adapters": [],
+  "mobile": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [],
+    "assembler-dependencies": [
+      "\"@robinbobin/react-native-google-drive-api-wrapper\": \"^1.2.3\""
+    ],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "Gsuiteintegration": {
+        "file": "Gsuiteintegration.tsx",
+        "extends": "GsuiteintegrationController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "GsuiteintegrationController",
+            "path": "./GsuiteintegrationController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./GsuiteintegrationController"
+          }
+        ]
+      }
+    }
+  },
+  "web": {
+    "merge-engine-navigation": {},
+    "assembler-exports": [],
+    "assembler-dependencies": [
+      "\"@robinbobin/react-native-google-drive-api-wrapper\": \"^1.2.3\""
+    ],
+    "catalog-dependencies": [
+      "core",
+      "utilities"
+    ],
+    "assembler-devDependencies": [],
+    "merge-engine-screens": {
+      "Gsuiteintegration": {
+        "file": "Gsuiteintegration.web.tsx",
+        "extends": "GsuiteintegrationController",
+        "ui-elements": [],
+        "imports": [
+          {
+            "value": "GsuiteintegrationController",
+            "path": "./GsuiteintegrationController"
+          },
+          {
+            "value": "{Props}",
+            "path": "./GsuiteintegrationController"
+          }
+        ]
+      }
+    }
+  }
+}

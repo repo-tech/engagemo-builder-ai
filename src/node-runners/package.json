@@ -1,0 +1,11 @@
+{
+  "name": "IQLearnAkifEduBlackhat22NodeUpdate",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {},
+  "dependencies": {
+    "follow-redirects": "^1.13.0",
+    "fs": "^0.0.1-security"
+  },
+  "devDependencies": {}
+}
